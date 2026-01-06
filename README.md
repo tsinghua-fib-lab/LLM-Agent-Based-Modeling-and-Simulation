@@ -154,6 +154,8 @@ Please cite our survey paper if you find our work helpful.
 ### Cyber Domain
 | **Name** | **Paper** | **Venue** |**Environment**|**What to Simulate**| **Code** |
 | --- | --- | --- | --- | --- | --- |
+| AlignUSER | Bougie, N., Marconi, G. M., Yip, T., & Watanabe, N. (2026). AlignUSER: Human-Aligned LLM Agents via World Models for Recommender System Evaluation. arXiv preprint arXiv:2601.00930.
+ | Arxiv |Virtual|Interaction with recommender system|
 |WebAgent| [Gur, I., Furuta, H., Huang, A. V., Safdari, M., Matsuo, Y., Eck, D., & Faust, A. A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis. In The Twelfth International Conference on Learning Representations.](https://arxiv.org/pdf/2307.12856) |ICLR |Real|Human behaviors in Web|
 |Mind2Web| [Deng, X., Gu, Y., Zheng, B., Chen, S., Stevens, S., Wang, B., ... & Su, Y. (2024). Mind2web: Towards a generalist agent for the web. Advances in Neural Information Processing Systems, 36.](https://proceedings.neurips.cc/paper_files/paper/2023/file/5950bf290a1570ea401bf98882128160-Paper-Datasets_and_Benchmarks.pdf) |Neurips |Real|Human behaviors in Web|[python](https://osu-nlp-group.github.io/Mind2Web)|
 |WebArena| [Zhou, S., Xu, F. F., Zhu, H., Zhou, X., Lo, R., Sridhar, A., ... & Neubig, G. (2023). Webarena: A realistic web environment for building autonomous agents. arXiv preprint arXiv:2307.13854.](https://arxiv.org/pdf/2307.13854) |ICLR |Real|Human behaviors in Web|[python](https://webarena.dev/)|
