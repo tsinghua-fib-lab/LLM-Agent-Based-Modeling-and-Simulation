@@ -58,6 +58,7 @@ Please cite our survey paper if you find our work helpful.
 |Alpacafarm| [Dubois, Y., Li, C. X., Taori, R., Zhang, T., Gulrajani, I., Ba, J., ... & Hashimoto, T. B. (2024). Alpacafarm: A simulation framework for methods that learn from human feedback. Advances in Neural Information Processing Systems, 36.](https://proceedings.neurips.cc/paper_files/paper/2023/file/5fc47800ee5b30b8777fdd30abcaaf3b-Paper-Conference.pdf)|Neurips|[Python]( https://github.com/tatsu-lab/alpaca_farm) |
 | Generative Agents| [Park, J. S., O'Brien, J., Cai, C. J., Morris, M. R., Liang, P., & Bernstein, M. S. (2023, October). Generative agents: Interactive simulacra of human behavior. In Proceedings of the 36th annual acm symposium on user interface software and technology (pp. 1-22).](https://dl.acm.org/doi/pdf/10.1145/3586183.3606763) | UIST|[Python](https://github.com/joonspk-research/generative_agents) |
 |Personalized Soups| [Jang, J., Kim, S., Lin, B. Y., Wang, Y., Hessel, J., Zettlemoyer, L., ... & Ammanabrolu, P. (2023). Personalized soups: Personalized large language model alignment via post-hoc parameter merging. arXiv preprint arXiv:2310.11564.](https://arxiv.org/pdf/2310.11564) |Arxiv|[Python](https://github.com/joeljang/RLPHF) |
+|CityReal| [Bougie, N., Ye, X., & Watanabe, N. (2026). CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents. arXiv preprint arXiv:2608.16897.](https://arxiv.org/abs/2608.16897)|Arxiv| |
 ### How to simulate actions
 | **Name** | **Paper** | **Venue** | **Code** |
 | --- | --- | --- | --- |
